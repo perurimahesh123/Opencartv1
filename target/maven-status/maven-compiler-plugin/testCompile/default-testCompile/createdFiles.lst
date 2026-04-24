@@ -1,0 +1,12 @@
+testCases\TC02_AccLogin.class
+pageObjects\loginPage.class
+utilites\DataProviders.class
+pageObjects\MyAccountPage.class
+pageObjects\AccReg.class
+testCases\TC01_AccReg.class
+utilites\ExtentReportManager.class
+utilites\ExcelUtility.class
+testCases\BaseClass.class
+pageObjects\BasePage.class
+pageObjects\HoPa.class
+testCases\TC03_LoginDDT.class
